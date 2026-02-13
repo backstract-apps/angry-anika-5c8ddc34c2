@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: angry-anika-5c8ddc34c2-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: angry-anika-5c8ddc34c2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
